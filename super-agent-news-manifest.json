@@ -1,0 +1,71 @@
+{
+  "citations": [
+    {
+      "source": "memeburn.com",
+      "title": "12 Best AI Website Builders in 2026",
+      "url": "https://www.memeburn.com/2026/06/12-best-ai-website-builders-2026/"
+    },
+    {
+      "source": "cnet.com",
+      "title": "You Can Now Let an AI Agent Modify Your WordPress.com Website",
+      "url": "https://www.cnet.com/tech/services-and-software/you-can-now-let-an-ai-agent-modify-your-wordpress-com-website/"
+    },
+    {
+      "source": "searchenginejournal.com",
+      "title": "Google Tells Developers To Build For AI Agents, Not Just Humans",
+      "url": "https://www.searchenginejournal.com/google-build-for-ai-agents/514275/"
+    }
+  ],
+  "design_plan": "rng_seed=42; hero_lines=2.4; AIDA=pass; bento_density=grid-auto-flow:dense; hero_centering=verified; button_contrast=AA; labels_sweep=pass",
+  "generated_at": "2026-07-03T21:57:40.746944+00:00",
+  "headline": "AI agent to build websites \u2014 from idea to live deploy with real computer use",
+  "site_brief": {
+    "audience": "founders, operators, and creators who want an AI agent to build and publish websites",
+    "canonical_url": "https://app.getsupers.com/use-cases/ai-agent-build-websites/",
+    "cluster_links": [
+      {
+        "slug": "order-food-with-ai",
+        "title": "Order food with AI",
+        "url": "https://app.getsupers.com/use-cases/order-food-with-ai/"
+      },
+      {
+        "slug": "book-rides-with-ai",
+        "title": "Book rides with AI",
+        "url": "https://app.getsupers.com/use-cases/book-rides-with-ai/"
+      },
+      {
+        "slug": "text-message-ai-assistant",
+        "title": "Text message AI assistant",
+        "url": "https://app.getsupers.com/use-cases/text-message-ai-assistant/"
+      },
+      {
+        "slug": "meta-display-ai-assistant",
+        "title": "Meta Display AI assistant",
+        "url": "https://app.getsupers.com/use-cases/meta-display-ai-assistant/"
+      },
+      {
+        "slug": "ai-agent-build-websites",
+        "title": "AI agent to build websites",
+        "url": "https://app.getsupers.com/use-cases/ai-agent-build-websites/"
+      },
+      {
+        "slug": "computer-use-cache",
+        "title": "Computer-use cache",
+        "url": "https://app.getsupers.com/use-cases/computer-use-cache/"
+      }
+    ],
+    "goal": "Create an indexable SEO use-case page in the /use-cases/ cluster. Target the practical query 'AI agent to build websites', show the exact job-to-be-done, and explain how Super can perform the workflow with real computer use and a reusable computer-use cache. Include sibling use-case links so the cluster feels intentional, crawlable, and useful.",
+    "kind": "use_case",
+    "queries": [
+      "AI agent build websites",
+      "AI website builder agent",
+      "AI agent GitHub deploy website",
+      "computer use AI website generation"
+    ],
+    "route_prefix": "use-cases",
+    "slug": "ai-agent-build-websites",
+    "title": "AI agent to build websites",
+    "use_case_intent": "show how Super can research, generate, push to GitHub, publish, and iterate website assets with real computer-use workflows"
+  },
+  "summary": "An indexable use\u2011case page showing how Super acts as an AI agent to build, deploy, and iterate websites using real computer workflows and a reusable computer-use cache. Designed for founders, operators, and creators who want an agent that actually pushes code, publishes sites, and improves over time."
+}
